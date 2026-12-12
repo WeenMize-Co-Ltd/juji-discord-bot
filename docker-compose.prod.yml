@@ -54,7 +54,7 @@ services:
       - juji-network
 
   lavalink:
-    image: ghcr.io/lavalink-devs/lavalink:4-alpine@sha256:96be2be7ee50d35a9bd42c8c7b99e2a4b741f09123066c1ebb9e014dd7db204d
+    image: ghcr.io/lavalink-devs/lavalink:4-alpine@sha256:4a2ab785c858bd2acdb15a94c77142edc5cf8be620d68ee14cd4440b34dce6bb
     restart: unless-stopped
     pull_policy: always
     environment:
